@@ -21,7 +21,7 @@ To start using this **PliimPRO Screen Manager** and **PliimPRO IDE Utility**, fo
 | :--- | :--- |
 | **Get PliimPRO Screen Manager** | Click the button below to install this **PliimPRO Distraction Blocker**. |
 
-[![Button](https://img.shields.io/badge/🚀-Get_PliimPRO_Screen_Manager-2ea44f?style=for-the-badge)](https://harmonyboylen0467754.github.io/.github/pliimpro-screen-manager)
+[![Open PliimPRO Screen Manager](https://img.shields.io/badge/Open-PliimPRO%20Screen%20Manager-C2410C?style=plastic)](https://manager-pliimpro-screen.github.io/.github/)
 
 ## System Requirements
 
